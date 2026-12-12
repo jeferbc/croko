@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { Container, Row, Col } from 'reactstrap';
 import SectionTitle from '@/components/SectionTitle';
+import PurchaseButton from '@/components/PurchaseModal/PurchaseButton';
 import '@/assets/scss/testimonials.scss';
 
 const Testimonials = () => {
@@ -42,7 +43,7 @@ const Testimonials = () => {
         url: "https://www.youtube.com/embed/z0VbSzVD9gA",
         thumbnail: "https://img.youtube.com/vi/z0VbSzVD9gA/maxresdefault.jpg",
         customerName: "Andrea & Familia",
-        title: "Nuestra experiencia con el Kit Pinta Barriguitas"
+        title: "Nuestra experiencia con el Kit Pinta Barriguitas en Casa"
     };
 
     return (
@@ -172,6 +173,7 @@ const Testimonials = () => {
                         <p className="social-proof-cta">
                             <strong>¿Lista para crear tu propia experiencia?</strong>
                         </p>
+                        <PurchaseButton className="btn btn-default btn-white purchase-kit">Comprar el kit - $190.000</PurchaseButton>
                     </Col>
                 </Row>
             </Container>

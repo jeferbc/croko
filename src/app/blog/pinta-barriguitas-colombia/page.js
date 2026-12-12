@@ -22,7 +22,7 @@ const faqQuestions = [
     },
     {
         question: '¿Cuánto cuesta pintar la barriguita en Colombia?',
-        answer: 'La sesión profesional presencial con Carolina en Medellín arranca desde $600.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.'
+        answer: 'La sesión profesional presencial con Carolina en Medellín arranca desde $450.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.'
     },
     {
         question: '¿Duelen las pinturas? ¿Pican?',

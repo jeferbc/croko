@@ -98,7 +98,7 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                         )}
                                         {!isKitPage && (
                                             <div style={ContactButtonStyles.div}>
-                                                <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola, estoy interesado en maquillaje prenatal en Medellín."}>Maquillaje Medellín</a>
+                                                <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola Carolina, estoy interesada en una sesión de pinta barriguitas en Medellín"}>Maquillaje Medellín</a>
                                             </div>
                                         )}
                                         <div style={{...ContactButtonStyles.div, marginTop: '25px'}} className='d-none d-lg-flex'>
@@ -107,8 +107,8 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                                     Obtener Kit - $190.000
                                                 </PurchaseButton>
                                             ) : (
-                                                <Link href='/' className="btn btn-default btn-white" style={ContactButtonStyles.a}>
-                                                    Kit de Maquillaje
+                                                <Link href='/#product' className="btn btn-default btn-white" style={ContactButtonStyles.a}>
+                                                    Kit Pinta Barriguitas en Casa
                                                 </Link>
                                             )}
                                         </div>

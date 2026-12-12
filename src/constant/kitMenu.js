@@ -30,7 +30,7 @@ export const KITMENUITEMS = [
             path: '/blog/baby-showers-colombia-actividades-regalos-croko'
          },
          {
-            title: 'Kit Maquillaje Prenatal Une a Hermanitos',
+            title: 'Kit Pinta Barriguitas en Casa Une a Hermanitos',
             type: 'link',
             path: '/blog/kit-maquillaje-prenatal-hermanitos'
          }

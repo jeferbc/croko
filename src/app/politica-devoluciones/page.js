@@ -57,7 +57,7 @@ export default function PoliticaDevoluciones() {
                                 </p>
                                 <p><strong>¿Cuánto tiempo tengo?</strong></p>
                                 <p>
-                                    Tienes <strong>cinco (5) días hábiles</strong> contados a partir del momento en que recibes tu Kit Pinta Barriguita.
+                                    Tienes <strong>cinco (5) días hábiles</strong> contados a partir del momento en que recibes tu Kit Pinta Barriguitas en Casa.
                                 </p>
                                 <p><strong>¿Qué condiciones debe cumplir el producto?</strong></p>
                                 <p>Para que podamos procesar tu devolución, el kit debe estar:</p>
@@ -197,7 +197,7 @@ export default function PoliticaDevoluciones() {
                                     Información Importante
                                 </h2>
                                 <p><strong>Envíos y entregas</strong></p>
-                                <p>Nuestro Kit Pinta Barriguita tiene un precio de <strong>$190.000 COP</strong> con <strong>envío incluido</strong> a todo Colombia. No hay costos ocultos ni cargos adicionales.</p>
+                                <p>Nuestro Kit Pinta Barriguitas en Casa tiene un precio de <strong>$190.000 COP</strong> con <strong>envío incluido</strong> a todo Colombia. No hay costos ocultos ni cargos adicionales.</p>
 
                                 <p><strong>Medio de pago</strong></p>
                                 <p>Todos los pagos se procesan de forma segura a través de <strong>Wompi</strong>, respaldado por Bancolombia. Aceptamos tarjetas de crédito y débito, PSE, Nequi y otros medios electrónicos.</p>

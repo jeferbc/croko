@@ -2,15 +2,15 @@ module.exports = {
   BlogData: [
     {
       id: 'kit-maquillaje-prenatal-hermanitos',
-      title: 'Más Allá de la Piel: Cómo el Kit Maquillaje Prenatal Une a Hermanitos y Bebé en Camino',
+      title: 'Más Allá de la Piel: Cómo el Kit Pinta Barriguitas en Casa Une a Hermanitos y Bebé en Camino',
       slug: 'kit-maquillaje-prenatal-hermanitos',
       image: 'https://ik.imagekit.io/ge17f66b4ma/Hermanitos_pintando%20(1)_zSIvHSy0K.webp?updatedAt=1757785105897',
-      description: 'Descubre cómo el Kit Maquillaje Prenatal fortalece vínculos familiares y prepara a los hermanitos para la llegada del nuevo bebé.',
+      description: 'Descubre cómo el Kit Pinta Barriguitas en Casa fortalece vínculos familiares y prepara a los hermanitos para la llegada del nuevo bebé.',
       date: '2024-10-01',
       dateModified: '2026-07-23',
       author: 'Carolina Rincón',
       content: `
-        <p>La dulce espera de un bebé es un viaje transformador, lleno de amor, anticipación y, a veces, una pizca de incertidumbre, especialmente para los más pequeños de la casa. En Croko Maquillaje Embarazadas, hemos sido testigos de la magia que ocurre cuando el arte prenatal se convierte en una experiencia compartida. Y por eso, hemos creado el <a href="/">Kit Maquillaje Prenatal en Casa</a>, una herramienta innovadora diseñada no solo para embellecer tu barriguita, sino para fortalecer el vínculo familiar y preparar el corazón de tus hijos mayores para la llegada de su nuevo hermanito o hermanita.</p>
+        <p>La dulce espera de un bebé es un viaje transformador, lleno de amor, anticipación y, a veces, una pizca de incertidumbre, especialmente para los más pequeños de la casa. En Croko Maquillaje Embarazadas, hemos sido testigos de la magia que ocurre cuando el arte prenatal se convierte en una experiencia compartida. Y por eso, hemos creado el <a href="/">Kit Pinta Barriguitas en Casa</a>, una herramienta innovadora diseñada no solo para embellecer tu barriguita, sino para fortalecer el vínculo familiar y preparar el corazón de tus hijos mayores para la llegada de su nuevo hermanito o hermanita.</p>
         
         <h2>El Desafío de los Celos y la Oportunidad de la Unión</h2>
         <p>Es completamente natural que los hermanitos mayores experimenten una mezcla de emoción, curiosidad y, a veces, un poco de inquietud o incluso celos ante la inminente llegada de un nuevo miembro. Su mundo está a punto de cambiar, y necesitan sentirse parte de este hermoso proceso, no desplazados por él. Aquí es donde el arte prenatal entra en juego como un poderoso conector.</p>
@@ -20,7 +20,7 @@ module.exports = {
         <p>Sociológicamente, actividades como pintar la barriguita en familia fortalecen la cohesión familiar. Crean un sentido de pertenencia y trabajo en equipo, donde cada miembro, sin importar su edad, tiene un rol activo y valorado en la anticipación del nuevo integrante. Se transforma una etapa de posible ansiedad en una actividad familiar positiva y memorable.</p>
         
         <h2>Manos Pequeñas, Grandes Corazones: La Participación de los Hermanitos</h2>
-        <p>Nuestro Kit Maquillaje Prenatal es mucho más que un conjunto de materiales; es una invitación a la creatividad y la conexión. Incluye dos dibujos personalizables, una paleta de 15 colores hipoalergénicos de pintura corporal profesional y pinceles de precisión, todo respaldado por tutoriales de video paso a paso que guían a la familia entera, incluso a los niños, para lograr resultados asombrosos sin necesidad de ser artistas.</p>
+        <p>Nuestro Kit Pinta Barriguitas en Casa es mucho más que un conjunto de materiales; es una invitación a la creatividad y la conexión. Incluye 4 diseños de plantilla, una plantilla personalizada con el nombre del bebé, una paleta de 15 colores hipoalergénicos de pintura corporal profesional y pinceles de precisión, todo respaldado por tutoriales de video paso a paso que guían a la familia entera, incluso a los niños, para lograr resultados asombrosos sin necesidad de ser artistas.</p>
         
         <p>Imagina este escenario:</p>
         <p><strong>Pintar la barriguita juntos:</strong> Los hermanitos pueden elegir colores, rellenar partes del diseño o incluso agregar sus propios trazos. Esta interacción directa con la piel de mamá no solo es divertida, sino que les permite expresar su amor y emoción.</p>
@@ -39,11 +39,11 @@ module.exports = {
         <p><strong>6. Sé flexible:</strong> La meta es la diversión y la conexión, no la perfección artística. Si los niños se distraen o pierden el interés, está bien tomar un descanso o dar por terminada la sesión.</p>
         
         <h2>Transforma la Espera en una Obra de Arte Familiar</h2>
-        <p>El embarazo es una etapa de creación, no solo de vida, sino también de nuevas dinámicas familiares. Con el Kit Maquillaje Prenatal en Casa de Croko Maquillaje Embarazadas, estás invirtiendo en más que un producto; estás invirtiendo en momentos de unión, de risas compartidas y de recuerdos imborrables que nutrirán el corazón de tus hijos y fortalecerán los lazos con el nuevo miembro de la familia. Es una experiencia segura, emotiva y tremendamente significativa.</p>
+        <p>El embarazo es una etapa de creación, no solo de vida, sino también de nuevas dinámicas familiares. Con el Kit Pinta Barriguitas en Casa de Croko Maquillaje Embarazadas, estás invirtiendo en más que un producto; estás invirtiendo en momentos de unión, de risas compartidas y de recuerdos imborrables que nutrirán el corazón de tus hijos y fortalecerán los lazos con el nuevo miembro de la familia. Es una experiencia segura, emotiva y tremendamente significativa.</p>
         
         <p>¡Te invito a transformar la espera de tu bebé en una obra de arte familiar y un lazo indestructible!</p>
         
-        <p>Ingresa en <a href="/">www.croko.co</a> para adquirir tu Kit Maquillaje Prenatal en Casa y comienza a pintar el futuro con amor, color y mucha conexión.</p>
+        <p>Ingresa en <a href="/">www.croko.co</a> para adquirir tu Kit Pinta Barriguitas en Casa y comienza a pintar el futuro con amor, color y mucha conexión.</p>
       `
     },
     {
@@ -710,7 +710,7 @@ module.exports = {
 
         <p>El entusiasmo del embarazo inspira a las futuras mamás a explorar formas únicas de conectar con su bebé. El belly painting (también conocido como "barriguitas pintadas") es una opción creativa y segura para celebrar esta etapa, siempre que se utilicen productos hipoalergénicos diseñados específicamente para piel sensible.</p>
 
-        <p>Con el <strong>Kit Maquillaje Prenatal en Casa de Croko</strong>, por solo 150,000 pesos con envío incluido en Colombia, puedes obtener los:</p>
+        <p>Con el <strong>Kit Pinta Barriguitas en Casa de Croko</strong>, por solo 190.000 pesos con envío incluido en Colombia, puedes obtener los:</p>
 
         <h3>Beneficios del Belly Painting:</h3>
         <ul>
@@ -847,7 +847,7 @@ module.exports = {
         <p>Tengo dos formas de acompañarte, y quiero explicarlas bien para que escojas la que de verdad encaja con tu momento.</p>
 
         <h3>Sesión presencial conmigo (Medellín y Valle de Aburrá)</h3>
-        <p>Voy a tu casa con todo el material, hacemos la conversación previa donde construimos el diseño a partir de la historia de tu familia —los colibríes, los arcoíris, los objetos, los símbolos que tengan sentido para ustedes—, y dedico dos horas a la sesión con la gente que invites. El valor arranca desde <strong>$600.000 COP</strong>. Lo que hace que el valor suba o baje no es el diseño: es la <strong>ubicación</strong> —las zonas más lejanas del Valle de Aburrá implican un pequeño ajuste por desplazamiento, pero el trabajo creativo lo hacemos igual de cuidadoso en cada caso—.</p>
+        <p>Voy a tu casa con todo el material, hacemos la conversación previa donde construimos el diseño a partir de la historia de tu familia —los colibríes, los arcoíris, los objetos, los símbolos que tengan sentido para ustedes—, y dedico dos horas a la sesión con la gente que invites. El valor arranca desde <strong>$450.000 COP</strong>. Lo que hace que el valor suba o baje no es el diseño: es la <strong>ubicación</strong> —las zonas más lejanas del Valle de Aburrá implican un pequeño ajuste por desplazamiento, pero el trabajo creativo lo hacemos igual de cuidadoso en cada caso—.</p>
 
         <p>Ese valor incluye todo: la conversación previa donde construimos el diseño a partir de la historia de tu familia, los materiales cosméticos de grado profesional, las dos horas de sesión a domicilio, y el trabajo de afinación final para que el resultado quede hermoso en fotografía. Quiero que sepas qué recibes y que decidas con tranquilidad.</p>
 
@@ -888,7 +888,7 @@ module.exports = {
         Alrededor de dos horas. No es una carrera, es un ritual.</p>
 
         <p><strong>¿Cuánto cuesta pintar la barriguita en Colombia?</strong><br />
-        La sesión profesional presencial conmigo en Medellín arranca desde $600.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.</p>
+        La sesión profesional presencial conmigo en Medellín arranca desde $450.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.</p>
 
         <p><strong>¿Duelen las pinturas? ¿Pican?</strong><br />
         No. Las pinturas cosméticas profesionales se sienten frescas sobre la piel, casi como un masaje suave con pincel. La mayoría de los bebés se animan durante la sesión y empiezan a saltar por la estimulación —es parte de la magia—.</p>
