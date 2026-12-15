@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "check:facts": "node tools/check-facts.mjs"
   },
   "dependencies": {
     "@babel/plugin-syntax-top-level-await": "^7.14.5",

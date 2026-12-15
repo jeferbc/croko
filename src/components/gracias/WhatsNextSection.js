@@ -11,7 +11,7 @@ const WhatsNextSection = () => {
         </li>
         <li className="mb-2">
           <i className="fa fa-truck text-success me-2"></i>
-          Tu kit llegará en 3-5 días hábiles
+          Tu kit llegará en 3 a 10 días hábiles según tu ciudad (en Medellín, el mismo día o al día siguiente)
         </li>
       </ul>
     </div>

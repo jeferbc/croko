@@ -133,8 +133,8 @@ module.exports = {
         <p><strong>Materiales necesarios:</strong></p>
         <ul>
           <li><a href="/">Kit completo de belly painting</a> con pinturas seguras para embarazadas</li>
-          <li>2 plantillas diferentes para dar opciones (incluidas en mi kit)</li>
-          <li>5 pinceles de varios tamaños</li>
+          <li>4 plantillas de diseño y 1 plantilla personalizada con el nombre del bebé (incluidas en mi kit)</li>
+          <li>4 pinceles de varios tamaños</li>
           <li>Toallitas húmedas para preparar la piel y limpiar pinceles durante el proceso</li>
           <li>Música relajante de fondo</li>
         </ul>
@@ -343,7 +343,7 @@ module.exports = {
 
         <p><strong>Para Empezar:</strong></p>
         <ul>
-          <li>Kit Completo Belly Painting: Incluye 2 plantillas, 5 pinceles, pinturas seguras, toallitas húmedas y tutorial paso a paso.</li>
+          <li>Kit Completo Belly Painting: Incluye 4 plantillas de diseño + 1 personalizada con el nombre del bebé, 4 pinceles, pinturas seguras, toallitas húmedas y tutorial paso a paso.</li>
           <li>Consulta gratuita por WhatsApp: Te ayudo a elegir la mejor combinación de actividades para tu evento específico.</li>
         </ul>
 
