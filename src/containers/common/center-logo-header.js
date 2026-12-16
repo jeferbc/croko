@@ -55,7 +55,7 @@ const CenterLogoHeader = (props) => {
                                 <div className="responsive-btn">
                                     <div className="actions" style={ActionsStyles.buttons}>
                                         { !isKit && (
-                                            <Link href='/' className={`btn btn-default btn-gradient text-white ${isKit ? 'kit' : 'local'}`} style={ActionsStyles.navButton}>KIT Maquillaje</Link>
+                                            <Link href='/' className={`btn btn-default btn-gradient text-white ${isKit ? 'kit' : 'local'}`} style={ActionsStyles.navButton}>Kit en Casa</Link>
                                         )}
                                         <button
                                             className="toggle-nav"

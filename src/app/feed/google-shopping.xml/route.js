@@ -12,7 +12,7 @@ export async function GET() {
     <item>
       <g:id>CROKO-KPB-001</g:id>
       <g:title>Kit Pinta Barriguita - Crea Recuerdos Únicos en Familia con Pintura Corporal para Embarazadas</g:title>
-      <g:description>Crea un recuerdo inolvidable de tu embarazo junto a tu familia. El Kit Pinta Barriguita incluye todo lo necesario: 15 colores de pinturas hipoalergénicas, pinceles profesionales, plantillas y videotutoriales paso a paso. +500 familias felices. Momento ideal: semanas 28-36. Envío gratis.</g:description>
+      <g:description>Crea un recuerdo inolvidable de tu embarazo junto a tu familia. El Kit Pinta Barriguita incluye todo lo necesario: 15 colores de pinturas hipoalergénicas, pinceles profesionales, plantillas y videotutoriales paso a paso. Más de 1.000 familias. Momento ideal: de la semana 26 a la 36. Envío gratis.</g:description>
       <g:link>${domain}/</g:link>
       <g:image_link>https://ik.imagekit.io/ge17f66b4ma/Fotokitcarrusel%20(1)%20(1)_kduJxCzra.png</g:image_link>
       <g:availability>in_stock</g:availability>
@@ -28,7 +28,7 @@ export async function GET() {
         <g:country>CO</g:country>
         <g:price>0 COP</g:price>
       </g:shipping>
-      <g:product_highlight>+500 familias han creado recuerdos inolvidables</g:product_highlight>
+      <g:product_highlight>Más de 1.000 familias han creado recuerdos inolvidables</g:product_highlight>
       <g:product_highlight>Todo incluido: 15 colores, pinceles, plantillas y videotutoriales</g:product_highlight>
       <g:product_highlight>Pinturas hipoalergénicas a base de agua 100% seguras</g:product_highlight>
       <g:product_highlight>Perfecto para baby showers y sesiones en familia</g:product_highlight>

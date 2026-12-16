@@ -51,10 +51,10 @@ const HeaderMobile = ({ isKitPage, customTitle }) => {
                                     <div className="header-trust-badges text-center mt-3">
                                         <small style={{ lineHeight: '1.6', color: '#444', display: 'inline-flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap', justifyContent: 'center', fontSize: '0.85rem' }}>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                                                <i className="fa fa-clock-o" style={{ fontSize: '1rem', color: '#c0882f' }}></i> Momento ideal: 28-36 semanas
+                                                <i className="fa fa-clock-o" style={{ fontSize: '1rem', color: '#c0882f' }}></i> Momento ideal: semanas 26-36
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> +500 familias felices
+                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> +1.000 familias felices
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
                                                 <i className="fa fa-truck" style={{ color: '#c0882f', fontSize: '1rem' }}></i> Envío gratis
@@ -64,7 +64,7 @@ const HeaderMobile = ({ isKitPage, customTitle }) => {
                                 )}
                                 {!isKitPage && (
                                     <div style={{ width: '100%', maxWidth: '250px' }} className="m-t-20">
-                                        <a className="btn btn-default btn-white whatsapp-local w-100" target="_blank" href={"https://wa.me/573168161717?text=Hola, estoy interesado en maquillaje prenatal en Medellín."}>Maquillaje Medellín</a>
+                                        <a className="btn btn-default btn-white whatsapp-local w-100" target="_blank" href={"https://wa.me/573168161717?text=Hola Carolina, estoy interesada en una sesión de pinta barriguitas en Medellín"}>Maquillaje Medellín</a>
                                     </div>
                                 )}
                                 <div style={{ width: '250px', maxWidth: '280px', marginTop: isKitPage ? '25px' : '0' }}>
@@ -74,7 +74,7 @@ const HeaderMobile = ({ isKitPage, customTitle }) => {
                                             <small style={{ fontSize: '0.85rem' }}>$190.000</small>
                                         </PurchaseButton>
                                     ) : (
-                                        <Link href='/' className="btn btn-default btn-white purchase-kit w-100">Kit de Maquillaje</Link>
+                                        <Link href='/#product' className="btn btn-default btn-white purchase-kit w-100">Kit Pinta Barriguitas en Casa</Link>
                                     )}
                                 </div>
                                 <div className="bottom-0 girl m-t-25">

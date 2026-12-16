@@ -40,7 +40,7 @@ const BellyPaintingCrossSell = () => {
         },
         {
             src: '/Kit%20foto%20690x551_2rLNnbXrzh.png?updatedAt=1747372670635',
-            alt: 'Kit de maquillaje prenatal DIY con materiales',
+            alt: 'Kit Pinta Barriguitas en Casa con pinturas, pinceles y plantillas',
             width: 690,
             height: 551
         }

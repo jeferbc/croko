@@ -59,6 +59,28 @@ const localBusinessSchema = {
     ]
 }
 
+const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://www.croko.co/belly-painting-medellin#service",
+    "name": "Sesión de pinta barriguitas a domicilio en Medellín",
+    "serviceType": "Belly painting para embarazadas",
+    "description": "Sesión presencial de belly painting a domicilio realizada por Carolina Rincón en Medellín y el Valle de Aburrá. Plan Básico: sesión en casa. Plan Integrado: sesión con fotografía profesional.",
+    "url": "https://www.croko.co/belly-painting-medellin",
+    "provider": { "@id": "https://www.croko.co/belly-painting-medellin#localbusiness" },
+    "areaServed": [
+        { "@type": "City", "name": "Medellín" },
+        { "@type": "City", "name": "Envigado" },
+        { "@type": "City", "name": "Bello" },
+        { "@type": "City", "name": "Itagüí" },
+        { "@type": "City", "name": "Sabaneta" }
+    ],
+    "offers": [
+        { "@type": "Offer", "name": "Plan Básico", "price": 450000, "priceCurrency": "COP" },
+        { "@type": "Offer", "name": "Plan Integrado", "price": 700000, "priceCurrency": "COP" }
+    ]
+}
+
 const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -84,6 +106,10 @@ export default function BellyPaintingMedellin() {
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema).replace(/</g, '\\u003c') }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema).replace(/</g, '\\u003c') }}
             />
             <script
                 type="application/ld+json"

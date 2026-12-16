@@ -15,21 +15,21 @@ const PricingTwo = () => (
                 <div className="service-feature ">
                     <div className="feature-text">
                         <span className="flaticon-rocket-ship feature-icon "></span>
-                        <h3 className="text-white feature-text-heading text-center">Kit Maquillaje</h3>
+                        <h3 className="text-white feature-text-heading text-center">Kit Pinta Barriguitas en Casa</h3>
                     </div>
                 </div>
                 <div>
                     <div className="price-feature-container" style={PriceStyle.div}>
                         <div className="price-features">
-                        <h5 className="price-feature text-center">3 diseños estandar</h5>
+                        <h5 className="price-feature text-center">4 diseños de plantilla</h5>
                             <h5 className="price-feature text-center">Pinturas y pinceles</h5>
                             <h5 className="price-feature text-center">Videotutoriales</h5>
                             <h5 className="price-feature text-center">Envío incluido a toda Colombia</h5>
                         </div>
                         <div className="price-value">
-                            <h6 className="price text-center">$<span className="large">190.000</span>/month</h6>
+                            <h6 className="price text-center">$<span className="large">190.000</span></h6>
                         </div>
-                        <Link href='/' className="btn btn-default btn-white">Ver kit de maquillaje</Link>
+                        <Link href='/#product' className="btn btn-default btn-white">Ver Kit Pinta Barriguitas en Casa</Link>
                     </div>
                 </div>
             </div>                          

@@ -17,6 +17,6 @@ export const TrustBadgesData = [
     {
         icon: 'fa fa-heart',
         suffix: '',
-        title: '+500 Familias Satisfechas'
+        title: '+1.000 Familias Satisfechas'
     }
 ];
