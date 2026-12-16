@@ -22,22 +22,8 @@ export default function sitemap() {
       url: `${baseUrl}/carolina-rincon`,
       lastModified: new Date('2026-07-23'),
     },
-    {
-      url: `${baseUrl}/politica-devoluciones`,
-      lastModified: new Date('2026-04-01'),
-    },
-    {
-      url: `${baseUrl}/politica-de-privacidad`,
-      lastModified: new Date('2026-04-20'),
-    },
-    {
-      url: `${baseUrl}/terminos-y-condiciones`,
-      lastModified: new Date('2026-04-20'),
-    },
-    {
-      url: `${baseUrl}/politica-cookies`,
-      lastModified: new Date('2026-04-20'),
-    },
+    // Legal pages are deliberately left out: two are noindex, and none are pages we want
+    // to rank. The sitemap lists only URLs we want indexed.
   ]
 
   const landingPage = {

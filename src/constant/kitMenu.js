@@ -10,9 +10,9 @@ export const KITMENUITEMS = [
       path: '/blog',
       children: [
          {
-            title: 'Qué Regalar en un Baby Shower',
+            title: 'Guía Pinta Barriguitas en Colombia',
             type: 'link',
-            path: '/blog/que-regalar-baby-shower-guia-definitiva'
+            path: '/blog/pinta-barriguitas-colombia'
          },
          {
             title: 'Qué Regalarle a una Embarazada',
@@ -25,9 +25,9 @@ export const KITMENUITEMS = [
             path: '/blog/actividades-baby-shower-emotivas-inolvidables'
          },
          {
-            title: 'Baby Showers en Colombia: El Toque Croko',
+            title: 'Maquillaje Seguro para Embarazadas',
             type: 'link',
-            path: '/blog/baby-showers-colombia-actividades-regalos-croko'
+            path: '/maquillaje-para-embarazadas'
          },
          {
             title: 'Kit Pinta Barriguitas en Casa Une a Hermanitos',
