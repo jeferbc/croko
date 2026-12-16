@@ -50,7 +50,7 @@ const productSchema = {
     "@type": "Product",
     "name": "Kit Pinta Barriguitas en Casa - Belly Painting para Embarazadas",
     "alternateName": ["Kit Pinta Barriguitas", "Kit Pintabarriguitas", "Kit Belly Painting"],
-    "description": "Crea un recuerdo inolvidable de tu embarazo junto a tu familia. Kit completo con 15 colores de pinturas hipoalergénicas, 4 pinceles profesionales, 4 diseños de plantilla más una plantilla personalizada con el nombre del bebé, y videotutoriales. +500 familias felices. Ideal para baby showers y sesiones fotográficas de maternidad.",
+    "description": "Crea un recuerdo inolvidable de tu embarazo junto a tu familia. Kit completo con 15 colores de pinturas hipoalergénicas, 4 pinceles profesionales, 4 diseños de plantilla más una plantilla personalizada con el nombre del bebé, y videotutoriales. Más de 1.000 familias. Ideal para baby showers y sesiones fotográficas de maternidad.",
     "image": [
         "https://ik.imagekit.io/ge17f66b4ma/Fotokitcarrusel%20(1)%20(1)_kduJxCzra.png"
     ],
@@ -59,32 +59,6 @@ const productSchema = {
         "name": "Croko"
     },
     "sku": "CROKO-KPB-001",
-    "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "bestRating": "5",
-        "reviewCount": "3"
-    },
-    "review": [
-        {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "María González" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-            "reviewBody": "Fue la experiencia más linda de mi embarazo. Mi esposo y mi hija participaron pintando juntos. Las pinturas son muy seguras y el resultado quedó hermoso. ¡Lo recomiendo 100%!"
-        },
-        {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Laura Martínez" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-            "reviewBody": "Me lo regalaron en mi baby shower y fue el mejor regalo que recibí. Todos participamos y nos divertimos muchísimo. Las plantillas son muy fáciles de usar, incluso sin experiencia."
-        },
-        {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Carolina Rodríguez" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-            "reviewBody": "Al principio tenía miedo porque pensé que no me iba a quedar bien, pero las instrucciones son súper claras. Quedé enamorada del resultado y tengo fotos hermosas para recordar."
-        }
-    ],
     "offers": {
         "@type": "Offer",
         "price": 190000,
@@ -126,7 +100,7 @@ const productSchema = {
             "@type": "MerchantReturnPolicy",
             "applicableCountry": "CO",
             "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 30,
+            "merchantReturnDays": 5,
             "returnMethod": "https://schema.org/ReturnByMail",
             "returnFees": "https://schema.org/ReturnFeesCustomerResponsibility"
         }
@@ -142,7 +116,7 @@ const faqSchema = {
             "name": "¿Son seguras las pinturas durante el embarazo?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "¡Absolutamente! Nuestras pinturas hipoalergénicas son especialmente formuladas para pieles sensibles y 100% seguras durante el embarazo. Son dermatológicamente probadas, no tóxicas, de uso cosmético corporal, y se remueven fácilmente con agua y jabón. Están fabricadas con ingredientes vegetales, ceras y minerales de alta pureza, sin perfume. Más de 500 familias las han usado sin ningún problema."
+                "text": "¡Absolutamente! Nuestras pinturas hipoalergénicas son especialmente formuladas para pieles sensibles y 100% seguras durante el embarazo. Son dermatológicamente probadas, no tóxicas, de uso cosmético corporal, y se remueven fácilmente con agua y jabón. Están fabricadas con ingredientes vegetales, ceras y minerales de alta pureza, sin perfume. Más de 1.000 familias las han usado sin ningún problema."
             }
         },
         {
@@ -158,7 +132,7 @@ const faqSchema = {
             "name": "¿Cuándo es el mejor momento para hacer belly painting?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "El tercer trimestre (semanas 28-36) es ideal, cuando la barriga está más redonda y la mamá aún se siente cómoda. Es perfecto como actividad de baby shower o como momento especial antes de que llegue el bebé. Sin embargo, es algo muy personal y depende del momento en que cada mamá se sienta segura y con ganas de crear este recuerdo único en familia."
+                "text": "El momento ideal es de la semana 26 a la 36. Depende de cómo se sienta cada mamá: pintar toma unas 2 horas sentada y, después de la semana 34, a algunas ya se les hace pesado, por eso conviene no dejarlo para el final. Es perfecto como actividad de baby shower o como un momento especial antes de que llegue el bebé."
             }
         },
         {

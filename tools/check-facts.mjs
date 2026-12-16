@@ -6,6 +6,9 @@
 //   4 plantillas de diseño + 1 personalizada con el nombre del bebé
 //   15 colores · 4 pinceles · llega en 3 a 10 días hábiles (Medellín: mismo día o siguiente)
 //   Sesión Medellín: Plan Básico $450.000 · Plan Integrado $700.000 (no hay plan económico)
+//   Más de 1.000 familias · semana 26 a la 36 · pinta barriguitas desde 2015
+//   Devoluciones: 5 días hábiles · correo: pintabarriguitas@croko.co
+//   Reseñas: solo reales de Google, mostradas sin marcado Review/AggregateRating
 //
 // When a fact changes, add the OLD value here so it can never come back.
 // Usage: npm run check:facts
@@ -28,7 +31,14 @@ const RULES = [
   [/estoy interesado\b/, 'Mensaje de WhatsApp: "estoy interesada"'],
   [/\b(1|3) ?(-|a) ?(3|5) días/, 'Entrega: 3 a 10 días hábiles'],
   [/\/month/, 'Texto de plantilla en inglés'],
-  [/\b300 familias/i, 'Dato viejo de familias'],
+  [/\b(300|500) familias/i, 'Son más de 1.000 familias'],
+  [/\b(24|28) ?(-|–|a|y) ?(34|36)\b|semanas? (24|28)\b|tercer trimestre \(semanas/i, 'Momento ideal: semana 26 a la 36'],
+  [/\b(11|once) años\b/i, 'Usar "desde 2015" (no se desactualiza)'],
+  [/(desde|en|empecé en) (<strong>)?2014\b|Medellín, 2014/i, 'Pinta barriguitas desde 2015'],
+  [/crokolina@gmail\.com/i, 'Correo: pintabarriguitas@croko.co'],
+  [/merchantReturnDays"?: ?(?!5\b)\d+/, 'Devoluciones: 5 días hábiles'],
+  [/María González|Laura Martínez|Carolina Rodríguez/, 'Testimonios inventados: solo reseñas reales'],
+  [/"@type": ?"(Review|AggregateRating)"/, 'No marcar reseñas copiadas de Google en el schema'],
 ];
 
 const files = [];

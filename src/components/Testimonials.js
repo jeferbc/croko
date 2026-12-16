@@ -3,40 +3,11 @@ import React, { useState } from 'react';
 import { Container, Row, Col } from 'reactstrap';
 import SectionTitle from '@/components/SectionTitle';
 import PurchaseButton from '@/components/PurchaseModal/PurchaseButton';
+import { googleReviews, GOOGLE_REVIEWS_URL } from '@/data/googleReviews';
 import '@/assets/scss/testimonials.scss';
 
 const Testimonials = () => {
     const [isVideoLoaded, setIsVideoLoaded] = useState(false);
-
-    const testimonials = [
-        {
-            id: 1,
-            name: "María González",
-            location: "Bogotá",
-            text: "Fue la experiencia más linda de mi embarazo. Mi esposo y mi hija participaron pintando juntos. Las pinturas son muy seguras y el resultado quedó hermoso. ¡Lo recomiendo 100%!",
-            rating: 5,
-            verified: true,
-            image: null // Placeholder - replace with actual customer photo
-        },
-        {
-            id: 2,
-            name: "Laura Martínez",
-            location: "Medellín",
-            text: "Me lo regalaron en mi baby shower y fue el mejor regalo que recibí. Todos participamos y nos divertimos muchísimo. Las plantillas son muy fáciles de usar, incluso sin experiencia.",
-            rating: 5,
-            verified: true,
-            image: null
-        },
-        {
-            id: 3,
-            name: "Carolina Rodríguez",
-            location: "Cali",
-            text: "Al principio tenía miedo porque pensé que no me iba a quedar bien, pero las instrucciones son súper claras. Quedé enamorada del resultado y tengo fotos hermosas para recordar.",
-            rating: 5,
-            verified: true,
-            image: null
-        }
-    ];
 
     const videoTestimonial = {
         videoId: "z0VbSzVD9gA",
@@ -130,42 +101,40 @@ const Testimonials = () => {
                     </Col>
                 </Row>
 
-                {/* Text Testimonials */}
-                <Row>
-                    {testimonials.map((testimonial) => (
-                        <Col lg="4" md="6" className="mb-4" key={testimonial.id}>
-                            <div className="testimonial-card shadows bg-white h-100">
-                                <div className="testimonial-rating mb-2">
-                                    {[...Array(testimonial.rating)].map((_, i) => (
-                                        <span key={i} className="star">⭐</span>
-                                    ))}
-                                </div>
-                                <p className="testimonial-text">
-                                    "{testimonial.text}"
-                                </p>
-                                <div className="testimonial-author">
-                                    <div className="author-info">
-                                        {testimonial.image && (
-                                            <img
-                                                src={testimonial.image}
-                                                alt={testimonial.name}
-                                                className="author-image"
-                                            />
-                                        )}
-                                        <div>
-                                            <p className="author-name mb-0">
-                                                <strong>{testimonial.name}</strong>
-                                            </p>
-                                            <p className="author-location text-muted mb-0">
-                                                {testimonial.location}
-                                            </p>
+                {/* Reseñas reales de Google (sin marcado de schema: reglas de Google) */}
+                {googleReviews.length > 0 && (
+                    <Row>
+                        {googleReviews.map((review) => (
+                            <Col lg="4" md="6" className="mb-4" key={review.name}>
+                                <div className="testimonial-card shadows bg-white h-100">
+                                    <div className="testimonial-rating mb-2" aria-label={`${review.rating} de 5 estrellas`}>
+                                        {[...Array(review.rating)].map((_, i) => (
+                                            <span key={i} className="star">⭐</span>
+                                        ))}
+                                    </div>
+                                    <p className="testimonial-text">"{review.text}"</p>
+                                    <div className="testimonial-author">
+                                        <div className="author-info">
+                                            <div>
+                                                <p className="author-name mb-0"><strong>{review.name}</strong></p>
+                                                <p className="author-location text-muted mb-0">
+                                                    {review.url ? (
+                                                        <a href={review.url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>Reseña en Google</a>
+                                                    ) : 'Reseña en Google'}
+                                                </p>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
-                            </div>
-                        </Col>
-                    ))}
-                </Row>
+                            </Col>
+                        ))}
+                    </Row>
+                )}
+                {GOOGLE_REVIEWS_URL && (
+                    <p className="text-center mb-0">
+                        <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#c0882f', fontWeight: 600 }}>Ver todas las reseñas en Google</a>
+                    </p>
+                )}
 
                 {/* Call to Action */}
                 <Row className="mt-4">

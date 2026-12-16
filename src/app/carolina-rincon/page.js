@@ -4,7 +4,7 @@ import { Container, Row, Col } from 'reactstrap'
 
 export const metadata = {
     title: 'Carolina Rincón: Microbióloga y Artista de Belly Painting | Croko',
-    description: 'Conoce a Carolina Rincón, microbióloga de la Universidad de Antioquia, fundadora de Croko y pionera del pinta barriguitas en Colombia con más de 11 años de experiencia.',
+    description: 'Conoce a Carolina Rincón, microbióloga de la Universidad de Antioquia, fundadora de Croko y pionera del pinta barriguitas en Colombia pintando barriguitas desde 2015.',
     alternates: {
         canonical: 'https://www.croko.co/carolina-rincon',
     },
@@ -26,7 +26,7 @@ const personSchema = {
     "name": "Carolina Rincón",
     "url": "https://www.croko.co/carolina-rincon",
     "jobTitle": "Artista de belly painting y fundadora de Croko",
-    "description": "Microbióloga industrial y ambiental de la Universidad de Antioquia. Desde 2014 se dedica al pinta barriguitas (belly painting) en Colombia: más de 800 sesiones presenciales en Medellín y más de 1.000 familias acompañadas con el Kit Croko en todo el país.",
+    "description": "Microbióloga industrial y ambiental de la Universidad de Antioquia. Desde 2015 se dedica al pinta barriguitas (belly painting) en Colombia: más de 800 sesiones presenciales en Medellín y más de 1.000 familias acompañadas con el Kit Croko en todo el país.",
     "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "Universidad de Antioquia"
@@ -76,7 +76,7 @@ export default function CarolinaRinconPage() {
                             <h2 style={{ color: '#c0882f', fontSize: '1.6rem', fontWeight: 600, marginTop: '35px', marginBottom: '14px' }}>Quién soy</h2>
                             <p style={{ marginBottom: '14px' }}>
                                 Soy microbióloga industrial y ambiental egresada de la <strong>Universidad de
-                                Antioquia</strong>, y desde <strong>2014</strong> me dedico exclusivamente a pintar
+                                Antioquia</strong>, y desde <strong>2015</strong> me dedico exclusivamente a pintar
                                 barriguitas de embarazadas en Colombia. Empecé siendo estudiante, y lo que comenzó
                                 como un hobby se convirtió en mi propósito: he pintado más de{' '}
                                 <strong>800 barriguitas de forma presencial</strong> en Medellín y el Valle de Aburrá,

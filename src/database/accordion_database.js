@@ -7,10 +7,9 @@ module.exports = {
           title: '¿QUÉ ES EL MAQUILLAJE PRENATAL (BELLY PAINTING)?'
       },
       {
-          text: `Se aconseja realizarlo a partir de la semana 28, pero lo más importante es que
-                 sea en el momento en que la mami tenga la barriga grande y se sienta cómoda
-                 con ella. Sin embargo, es algo muy personal y depende del momento en que
-                 cada una se sienta segura y con ganas de pintarse. `,
+          text: `Se aconseja realizarlo de la semana 26 a la 36. Depende de cómo se sienta
+                 cada mamá: la sesión dura unas 2 horas sentada y, después de la semana 34,
+                 a algunas ya se les hace pesado, por eso conviene no dejarlo para el final.`,
           title: '¿CUÁNDO SE ACONSEJA PINTARSE LA BARRIGA?'
       },
       {
@@ -64,7 +63,7 @@ module.exports = {
   ],
   KitAccordionData:[
     {
-        text: `¡Absolutamente! Nuestras pinturas hipoalergénicas son especialmente formuladas para pieles sensibles y 100% seguras durante el embarazo. Son dermatológicamente probadas, no tóxicas, de uso cosmético corporal, y se remueven fácilmente con agua y jabón. Están fabricadas con ingredientes vegetales, ceras y minerales de alta pureza, sin perfume. Más de 500 familias las han usado sin ningún problema.`,
+        text: `¡Absolutamente! Nuestras pinturas hipoalergénicas son especialmente formuladas para pieles sensibles y 100% seguras durante el embarazo. Son dermatológicamente probadas, no tóxicas, de uso cosmético corporal, y se remueven fácilmente con agua y jabón. Están fabricadas con ingredientes vegetales, ceras y minerales de alta pureza, sin perfume. Más de 1.000 familias las han usado sin ningún problema.`,
         title: '¿Son seguras las pinturas durante el embarazo?'
     },
     {
@@ -72,7 +71,7 @@ module.exports = {
         title: '¿Necesito habilidades artísticas para usarlo?'
     },
     {
-        text: `El tercer trimestre (semanas 28-36) es ideal, cuando la barriga está más redonda y la mamá aún se siente cómoda. Es perfecto como actividad de baby shower o como momento especial antes de que llegue el bebé. Sin embargo, es algo muy personal y depende del momento en que cada mamá se sienta segura y con ganas de crear este recuerdo único en familia.`,
+        text: `El momento ideal es de la semana 26 a la 36. Depende de cómo se sienta cada mamá: pintar toma unas 2 horas sentada y, después de la semana 34, a algunas ya se les hace pesado, por eso conviene no dejarlo para el final. Es perfecto como actividad de baby shower o como un momento especial antes de que llegue el bebé.`,
         title: '¿Cuándo es el mejor momento para hacer belly painting?'
     },
     {

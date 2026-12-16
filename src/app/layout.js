@@ -59,7 +59,7 @@ const websiteSchema = {
 
 export const metadata = {
   title: 'Kit Pinta Barriguitas en Casa | Belly Painting Colombia',
-  description: 'Pinta tu barriga en casa con 15 colores hipoalergénicos, plantillas y videotutoriales. Envío gratis en Colombia. +500 familias felices. Ideal para baby shower.',
+  description: 'Pinta tu barriga en casa con 15 colores hipoalergénicos, plantillas y videotutoriales. Envío gratis en Colombia. Más de 1.000 familias. Ideal para baby shower.',
   keywords: 'kit pinta barriguitas, kit pintabarriguitas, kit pinta barriguita, pintabarriguitas, pintura barriga embarazada, kit belly painting, pinturas embarazadas, body paint embarazo, pintar barriguita, envío gratis Colombia, donde comprar pintura para pintar barriga embarazada, pinturas para pintar la barriga, pintura para embarazadas, pinturas para belly painting, pinturas para tripa embarazada',
   alternates: {
     canonical: 'https://www.croko.co/',

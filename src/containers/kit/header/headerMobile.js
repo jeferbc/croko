@@ -51,10 +51,10 @@ const HeaderMobile = ({ isKitPage, customTitle }) => {
                                     <div className="header-trust-badges text-center mt-3">
                                         <small style={{ lineHeight: '1.6', color: '#444', display: 'inline-flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap', justifyContent: 'center', fontSize: '0.85rem' }}>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                                                <i className="fa fa-clock-o" style={{ fontSize: '1rem', color: '#c0882f' }}></i> Momento ideal: 28-36 semanas
+                                                <i className="fa fa-clock-o" style={{ fontSize: '1rem', color: '#c0882f' }}></i> Momento ideal: semanas 26-36
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> +500 familias felices
+                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> +1.000 familias felices
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
                                                 <i className="fa fa-truck" style={{ color: '#c0882f', fontSize: '1rem' }}></i> Envío gratis
