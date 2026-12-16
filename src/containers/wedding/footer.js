@@ -28,6 +28,14 @@ const Footer = (props) => {
                             <Link href="/belly-painting-medellin" style={{color: '#888', fontSize: '12px', textDecoration: 'none'}}>
                                 Belly painting a domicilio en Medellín
                             </Link>
+                            <span style={{color: '#888', fontSize: '12px', margin: '0 8px'}}>·</span>
+                            <Link href="/maquillaje-para-embarazadas" style={{color: '#888', fontSize: '12px', textDecoration: 'none'}}>
+                                Maquillaje seguro para embarazadas
+                            </Link>
+                            <span style={{color: '#888', fontSize: '12px', margin: '0 8px'}}>·</span>
+                            <Link href="/carolina-rincon" style={{color: '#888', fontSize: '12px', textDecoration: 'none'}}>
+                                Sobre Carolina Rincón
+                            </Link>
                         </div>
                         <div className="legal-links text-center mt-2">
                             <Link href="/terminos-y-condiciones" style={{color: '#888', fontSize: '12px', textDecoration: 'none', marginRight: '15px'}}>

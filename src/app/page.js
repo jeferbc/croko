@@ -11,6 +11,32 @@ const ProductVideos = dynamic(() => import('@/containers/wedding/productVideos')
 const AccordionElementSection = dynamic(() => import('@/containers/elements/accordion'))
 const PopularPosts = dynamic(() => import('@/containers/blog/posts'))
 
+const HOME_TITLE = 'Kit Pinta Barriguitas: Pintura para Barriga de Embarazada'
+const HOME_DESCRIPTION = 'Pintura para la barriga de embarazada: kit con 15 colores hipoalergénicos, plantillas y videotutoriales. Envío gratis en Colombia. Ideal para baby shower.'
+const HOME_IMAGE = 'https://ik.imagekit.io/ge17f66b4ma/Kit%20foto%20690x551_2rLNnbXrzh.png'
+
+export const metadata = {
+    title: HOME_TITLE,
+    description: HOME_DESCRIPTION,
+    keywords: 'kit pinta barriguitas, pintura para barriga embarazada, pinturas para embarazadas, donde comprar pintura para pintar barriga embarazada, pintura corporal embarazadas, kit belly painting, pintabarriguitas, body paint embarazo, envío gratis Colombia',
+    alternates: {
+        canonical: 'https://www.croko.co/',
+    },
+    openGraph: {
+        url: 'https://www.croko.co/',
+        type: 'website',
+        title: HOME_TITLE,
+        description: 'Kit completo para pintar tu barriguita. Pinturas seguras + plantillas + tutorial. Envío gratis Colombia.',
+        images: [{ url: HOME_IMAGE }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: HOME_TITLE,
+        description: 'Kit completo para pintar tu barriguita. Pinturas seguras + plantillas. Envío gratis.',
+        images: [HOME_IMAGE],
+    },
+}
+
 const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -117,6 +143,14 @@ const faqSchema = {
             "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "¡Absolutamente! Nuestras pinturas hipoalergénicas son especialmente formuladas para pieles sensibles y 100% seguras durante el embarazo. Son dermatológicamente probadas, no tóxicas, de uso cosmético corporal, y se remueven fácilmente con agua y jabón. Están fabricadas con ingredientes vegetales, ceras y minerales de alta pureza, sin perfume. Más de 1.000 familias las han usado sin ningún problema."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Qué pintura usar para pintar la barriga de embarazada y dónde comprarla?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usa pintura cosmética corporal a base de agua, hipoalergénica y formulada para la piel. No se recomienda la pintura acrílica, la témpera ni los pintacaritas de la calle: no están hechos para aplicarse en la piel, incomodan y el acabado es pobre. En Colombia puedes comprar el Kit Pinta Barriguitas Croko aquí mismo por $190.000 con envío gratis: trae 15 colores de pintura cosmética, plantillas, pinceles y videotutoriales."
             }
         },
         {
