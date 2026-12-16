@@ -27,7 +27,8 @@ const RULES = [
   [/150[.,]?000/, 'Precio viejo: el kit cuesta 190.000'],
   [/(600|650|900)[.,]000/, 'Precio viejo de sesión: Básico 450.000, Integrado 700.000'],
   [/plan económico/i, 'El plan económico no existe'],
-  [/\b[Kk][Ii][Tt] (de )?[Mm]aquillaje/, 'Nombre único: "Kit Pinta Barriguitas en Casa"'],
+  // Las reseñas reales de Google se citan tal cual, aunque digan "kit de maquillaje".
+  [/\b[Kk][Ii][Tt] (de )?[Mm]aquillaje/, 'Nombre único: "Kit Pinta Barriguitas en Casa"', ['src/data/googleReviews.js']],
   [/estoy interesado\b/, 'Mensaje de WhatsApp: "estoy interesada"'],
   [/\b(1|3) ?(-|a) ?(3|5) días/, 'Entrega: 3 a 10 días hábiles'],
   [/\/month/, 'Texto de plantilla en inglés'],
@@ -52,7 +53,8 @@ SCAN.forEach((p) => walk(join(ROOT, p)));
 let problems = 0;
 for (const file of files) {
   readFileSync(file, 'utf8').split('\n').forEach((line, i) => {
-    for (const [re, why] of RULES) {
+    for (const [re, why, exempt = []] of RULES) {
+      if (exempt.includes(relative(ROOT, file))) continue;
       const m = line.match(re);
       if (m) {
         problems++;

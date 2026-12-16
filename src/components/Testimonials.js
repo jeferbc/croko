@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { Container, Row, Col } from 'reactstrap';
 import SectionTitle from '@/components/SectionTitle';
 import PurchaseButton from '@/components/PurchaseModal/PurchaseButton';
-import { googleReviews, GOOGLE_REVIEWS_URL } from '@/data/googleReviews';
+import { googleReviews, GOOGLE_REVIEWS_URL, GOOGLE_REVIEWS_TOTAL, HOME_REVIEWS_COUNT } from '@/data/googleReviews';
 import '@/assets/scss/testimonials.scss';
 
 const Testimonials = () => {
@@ -103,8 +103,13 @@ const Testimonials = () => {
 
                 {/* Reseñas reales de Google (sin marcado de schema: reglas de Google) */}
                 {googleReviews.length > 0 && (
+                    <p className="text-center mb-4" style={{ color: '#7e7e7e' }}>
+                        <strong style={{ color: '#c0882f' }}>5,0 ⭐</strong> en Google · {GOOGLE_REVIEWS_TOTAL} reseñas
+                    </p>
+                )}
+                {googleReviews.length > 0 && (
                     <Row>
-                        {googleReviews.map((review) => (
+                        {googleReviews.slice(0, HOME_REVIEWS_COUNT).map((review) => (
                             <Col lg="4" md="6" className="mb-4" key={review.name}>
                                 <div className="testimonial-card shadows bg-white h-100">
                                     <div className="testimonial-rating mb-2" aria-label={`${review.rating} de 5 estrellas`}>
@@ -132,7 +137,7 @@ const Testimonials = () => {
                 )}
                 {GOOGLE_REVIEWS_URL && (
                     <p className="text-center mb-0">
-                        <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#c0882f', fontWeight: 600 }}>Ver todas las reseñas en Google</a>
+                        <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" style={{ color: '#c0882f', fontWeight: 600 }}>Ver las {GOOGLE_REVIEWS_TOTAL} reseñas en Google</a>
                     </p>
                 )}
 
