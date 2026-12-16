@@ -72,7 +72,7 @@ export default function PoliticaDePrivacidad() {
 
                                 <h3 style={{ marginTop: '40px' }}>8. Derechos</h3>
                                 <p>
-                                    Acceso, rectificación, cancelación, oposición (Ley 1581 de 2012). Contacte a crokolina@gmail.com.
+                                    Acceso, rectificación, cancelación, oposición (Ley 1581 de 2012). Contacte a pintabarriguitas@croko.co.
                                 </p>
 
                                 <h3 style={{ marginTop: '40px' }}>9. Transferencias internacionales</h3>
@@ -91,7 +91,7 @@ export default function PoliticaDePrivacidad() {
                                 </p>
 
                                 <p className="mt-4">
-                                    <strong>Contacte a crokolina@gmail.com o +57 316 816 1717.</strong>
+                                    <strong>Contacte a pintabarriguitas@croko.co o +57 316 816 1717.</strong>
                                 </p>
                             </div>
                         </div>

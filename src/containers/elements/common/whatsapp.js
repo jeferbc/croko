@@ -18,7 +18,7 @@ var whatsappRibbonStyles = {
 const WhatsappRibbon = (props) => {
   const baseMessage = props.kit
     ? 'Hola! 👋 Estoy interesada en el Kit de Pintura de Barriguita. Me gustaría saber más sobre:'
-    : 'Hola, estoy interesado en maquillaje prenatal en Medellín.';
+    : 'Hola Carolina, estoy interesada en una sesión de pinta barriguitas en Medellín';
 
   const [href, setHref] = useState(
     `https://wa.me/573168161717?text=${encodeURIComponent(baseMessage)}`

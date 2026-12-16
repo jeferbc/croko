@@ -85,10 +85,10 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                             <div className="header-trust-badges text-center mt-3 mb-3">
                                                 <small className="text-muted">
                                                     <span className="me-3">
-                                                        <i className="fa fa-clock-o ml-2" style={{ color: '#c0882f' }}></i> Momento ideal: 28-36 semanas
+                                                        <i className="fa fa-clock-o ml-2" style={{ color: '#c0882f' }}></i> Momento ideal: semanas 26-36
                                                     </span>
                                                     <span className="me-3">
-                                                        <i className="fa fa-heart ml-2" style={{ color: '#c0882f' }}></i> +500 familias felices
+                                                        <i className="fa fa-heart ml-2" style={{ color: '#c0882f' }}></i> +1.000 familias felices
                                                     </span>
                                                     <span className="me-3">
                                                         <i className="fa fa-truck ml-2" style={{ color: '#c0882f' }}></i> Envío gratis
@@ -98,7 +98,7 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                         )}
                                         {!isKitPage && (
                                             <div style={ContactButtonStyles.div}>
-                                                <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola, estoy interesado en maquillaje prenatal en Medellín."}>Maquillaje Medellín</a>
+                                                <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola Carolina, estoy interesada en una sesión de pinta barriguitas en Medellín"}>Maquillaje Medellín</a>
                                             </div>
                                         )}
                                         <div style={{...ContactButtonStyles.div, marginTop: '25px'}} className='d-none d-lg-flex'>
@@ -107,8 +107,8 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                                     Obtener Kit - $190.000
                                                 </PurchaseButton>
                                             ) : (
-                                                <Link href='/' className="btn btn-default btn-white" style={ContactButtonStyles.a}>
-                                                    Kit de Maquillaje
+                                                <Link href='/#product' className="btn btn-default btn-white" style={ContactButtonStyles.a}>
+                                                    Kit Pinta Barriguitas en Casa
                                                 </Link>
                                             )}
                                         </div>

@@ -47,14 +47,14 @@ export default function TerminosYCondiciones() {
                                 <p>
                                     Envío gratis en Colombia para kits.
                                     <br />
-                                    <strong>Transportadoras:</strong> Interrapidisimo (1-3 días en ciudades principales; 3-5 días en áreas remotas, supeditados a www.interrapidisimo.com).
+                                    <strong>Transportadoras:</strong> Interrapidisimo. El kit llega en 3 a 10 días hábiles según la ciudad (supeditado a www.interrapidisimo.com). En Medellín llega el mismo día o al día siguiente, según la hora del pedido.
                                     <br />
                                     No responsables por retrasos externos.
                                 </p>
 
                                 <h3 style={{ marginTop: '40px' }}>5. Devoluciones y retracto</h3>
                                 <p>
-                                    <strong>Derecho de retracto:</strong> 5 días hábiles (Ley 1480 de 2011). Contacte a crokolina@gmail.com.
+                                    <strong>Derecho de retracto:</strong> 5 días hábiles (Ley 1480 de 2011). Contacte a pintabarriguitas@croko.co.
                                     <br />
                                     <strong>Tiempos de devolución:</strong> 5-10 días hábiles tras verificación.
                                     <br />
@@ -94,7 +94,7 @@ export default function TerminosYCondiciones() {
                                 </p>
 
                                 <p className="mt-4">
-                                    <strong>Contacte a crokolina@gmail.com o +57 316 816 1717.</strong>
+                                    <strong>Contacte a pintabarriguitas@croko.co o +57 316 816 1717.</strong>
                                 </p>
                             </div>
                         </div>

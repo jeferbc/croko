@@ -10,11 +10,11 @@ const URL = `https://www.croko.co/blog/${SLUG}`
 const faqQuestions = [
     {
         question: '¿Es seguro pintar la barriguita durante el embarazo?',
-        answer: 'Sí, siempre que se usen pinturas cosméticas a base de agua, hipoalergénicas, sin interruptores endocrinos, formuladas para aplicación en piel. En once años y más de 800 sesiones no hemos tenido un caso de alergia. No se recomienda pintura acrílica ni pintacaritas de la calle, no tanto por peligro como por incomodidad y acabado pobre.'
+        answer: 'Sí, siempre que se usen pinturas cosméticas a base de agua, hipoalergénicas, sin interruptores endocrinos, formuladas para aplicación en piel. Desde 2015, en más de 800 sesiones, no hemos tenido un caso de alergia. No se recomienda pintura acrílica ni pintacaritas de la calle, no tanto por peligro como por incomodidad y acabado pobre.'
     },
     {
         question: '¿A qué mes del embarazo se puede pintar la barriguita?',
-        answer: 'Idealmente entre la semana 24 (mes 6) y la semana 34 (mes 8). Antes, la respuesta del bebé no es visible aún para quienes acompañan. Después, muchas mamás se sienten menos cómodas con su cuerpo para la experiencia. Cada mujer decide su momento.'
+        answer: 'Idealmente de la semana 26 a la 36. Antes, la respuesta del bebé no es visible aún para quienes acompañan. Depende de cómo se sienta cada mamá: la sesión dura unas 2 horas sentada y, después de la semana 34, a algunas ya se les hace pesado, así que conviene no dejarlo para el final.'
     },
     {
         question: '¿Cuánto dura una sesión de pinta barriguitas?',
@@ -22,7 +22,7 @@ const faqQuestions = [
     },
     {
         question: '¿Cuánto cuesta pintar la barriguita en Colombia?',
-        answer: 'La sesión profesional presencial con Carolina en Medellín arranca desde $600.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.'
+        answer: 'La sesión profesional presencial con Carolina en Medellín arranca desde $450.000 COP. El Kit Croko, para vivir la experiencia en casa en cualquier ciudad, cuesta $190.000 COP con envío incluido. En el país, los servicios profesionales suelen estar entre $400.000 y $800.000 COP.'
     },
     {
         question: '¿Duelen las pinturas? ¿Pican?',

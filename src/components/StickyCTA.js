@@ -40,7 +40,7 @@ const StickyCTA = ({
             <div className="sticky-cta-content">
                 <div className="urgency-badge">
                     <i className="fa fa-clock-o"></i>
-                    <span>Momento ideal: 28 - 36 semanas</span>
+                    <span>Momento ideal: 26 - 36 semanas</span>
                 </div>
                 <div className="buttons-row">
                     <button

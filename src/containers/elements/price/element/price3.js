@@ -74,7 +74,7 @@ const PricingThree = () => (
                                     <div className="price-value mt-auto">
                                         <h6 className="price text-center font-primary">$<span className="large font-primary">{item.price}</span></h6>
                                     </div>
-                                    <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola, estoy interesado en el plan " + item.title + " en Medellín"}>Contáctanos</a>
+                                    <a className="btn btn-default btn-white whatsapp-local" target="_blank" href={"https://wa.me/573168161717?text=Hola Carolina, estoy interesada en el plan " + item.title + " para una sesión de pinta barriguitas en Medellín"}>Contáctanos</a>
                                 </div>
                             </div>
                         </div>
@@ -90,7 +90,7 @@ const PricingThree = () => (
                 <div className="price-feature-container set-relative" style={PriceStyle.innerContainer}>
                     <div className="feature-text">
                         <span className="flaticon-diamond feature-icon"></span>
-                        <h4 className="feature-text-heading text-center bold text-uppercase font-primary">KIT PINTABARRIGUITAS</h4>
+                        <h4 className="feature-text-heading text-center bold text-uppercase font-primary">KIT PINTA BARRIGUITAS EN CASA</h4>
                         <hr className="set-border" />
                     </div>
                     <div className="price-features font-primary" style={PriceStyle.featureContainer}>
@@ -104,7 +104,7 @@ const PricingThree = () => (
                         <div className="price-value mt-auto">
                             <h6 className="price text-center">$<span className="large">190.000</span></h6>
                         </div>
-                        <Link href='/' className="btn btn-default btn-white text-white">Ver kit de pintabarriguita</Link>
+                        <Link href='/#product' className="btn btn-default btn-white text-white">Ver el kit</Link>
                     </div>
                 </div>
             </div>
@@ -114,7 +114,7 @@ const PricingThree = () => (
                 <div className="service-feature">
                     <div className="feature-text">
                     <span className="flaticon-diamond feature-icon" style={PriceStyle.color}></span>
-                        <h4 className="feature-text-heading text-center bold text-uppercase" style={PriceStyle.color}>KIT PINTABARRIGUITAS</h4>
+                        <h4 className="feature-text-heading text-center bold text-uppercase" style={PriceStyle.color}>KIT PINTA BARRIGUITAS EN CASA</h4>
                     </div>
                 </div>
                 <div>
@@ -129,7 +129,7 @@ const PricingThree = () => (
                         <div className="price-value">
                             <h6 className="price text-center">$<span className="large">190.000</span></h6>
                         </div>
-                        <Link href='/' className="btn btn-default btn-white text-white">Ver kit de pintabarriguita</Link>
+                        <Link href='/#product' className="btn btn-default btn-white text-white">Ver el kit</Link>
                     </div>
                 </div>
             </div>

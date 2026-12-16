@@ -44,7 +44,7 @@ const SocialMedia = (props) => (
     <li>
       <a
         className={`copyright-text ${props.kit ? 'whatsapp-kit' : 'whatsapp-local'}`}
-        href="https://wa.me/573168161717?text=Hola, estoy interesado en maquillaje prenatal en Medellín."
+        href="https://wa.me/573168161717?text=Hola Carolina, estoy interesada en una sesión de pinta barriguitas en Medellín"
         target='_blank'
         rel="noopener noreferrer"
         aria-label="Contáctanos por WhatsApp"
