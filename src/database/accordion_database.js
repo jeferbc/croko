@@ -67,7 +67,7 @@ module.exports = {
         title: '¿Son seguras las pinturas durante el embarazo?'
     },
     {
-        text: `Usa pintura cosmética corporal a base de agua, hipoalergénica y formulada para la piel. No se recomienda la pintura acrílica, la témpera ni los pintacaritas de la calle: no están hechos para aplicarse en la piel, incomodan y el acabado es pobre. En Colombia puedes comprar el Kit Pinta Barriguitas Croko aquí mismo por $190.000 con envío gratis: trae 15 colores de pintura cosmética, plantillas, pinceles y videotutoriales.`,
+        text: `Usa pintura cosmética corporal a base de agua, hipoalergénica y formulada para la piel. No se recomienda la pintura acrílica, la témpera ni los pintacaritas de la calle: no están hechos para aplicarse en la piel, incomodan y el acabado es pobre. En Colombia puedes comprar el Kit Pinta Barriguitas en Casa aquí mismo por $190.000 con envío gratis: trae 15 colores de pintura cosmética, plantillas, pinceles y videotutoriales.`,
         title: '¿Qué pintura usar para pintar la barriga de embarazada y dónde comprarla?'
     },
     {
