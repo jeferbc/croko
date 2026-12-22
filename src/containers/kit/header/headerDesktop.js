@@ -88,7 +88,7 @@ const HeaderDesktop = ({ isKitPage, customTitle }) => {
                                                         <i className="fa fa-clock-o ml-2" style={{ color: '#c0882f' }}></i> Momento ideal: semanas 26-36
                                                     </span>
                                                     <span className="me-3">
-                                                        <i className="fa fa-heart ml-2" style={{ color: '#c0882f' }}></i> +1.000 familias felices
+                                                        <i className="fa fa-heart ml-2" style={{ color: '#c0882f' }}></i> Más de 1.000 familias
                                                     </span>
                                                     <span className="me-3">
                                                         <i className="fa fa-truck ml-2" style={{ color: '#c0882f' }}></i> Envío gratis
