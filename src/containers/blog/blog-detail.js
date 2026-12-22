@@ -151,7 +151,7 @@ const BlogDetail = ({ post }) => {
                                 <h6 style={{ color: '#c0882f', marginBottom: '12px' }}>Sobre la autora</h6>
                                 <p style={{ marginBottom: '10px' }}>
                                     <strong>Carolina Rincón</strong> es microbióloga de la Universidad de Antioquia y
-                                    fundadora de Croko (Medellín). Pinta barriguitas desde 2015:
+                                    fundadora de Croko (Medellín, 2016). Pinta barriguitas desde 2015:
                                     más de 800 sesiones presenciales y más de 1.000 familias acompañadas en Colombia
                                     con el Kit Croko, el primer kit pinta barriguitas creado en el país.
                                 </p>

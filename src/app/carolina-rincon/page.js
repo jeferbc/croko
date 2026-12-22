@@ -26,7 +26,7 @@ const personSchema = {
     "name": "Carolina Rincón",
     "url": "https://www.croko.co/carolina-rincon",
     "jobTitle": "Artista de belly painting y fundadora de Croko",
-    "description": "Microbióloga industrial y ambiental de la Universidad de Antioquia. Desde 2015 se dedica al pinta barriguitas (belly painting) en Colombia: más de 800 sesiones presenciales en Medellín y más de 1.000 familias acompañadas con el Kit Croko en todo el país.",
+    "description": "Microbióloga industrial y ambiental de la Universidad de Antioquia. Artista de Medellín. Hace maquillaje corporal desde 2014, pinta barriguitas (belly painting) desde 2015 y fundó Croko en 2016: más de 800 sesiones presenciales en Medellín y más de 1.000 familias acompañadas con el Kit Croko en todo el país.",
     "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "Universidad de Antioquia"
@@ -76,8 +76,8 @@ export default function CarolinaRinconPage() {
                             <h2 style={{ color: '#c0882f', fontSize: '1.6rem', fontWeight: 600, marginTop: '35px', marginBottom: '14px' }}>Quién soy</h2>
                             <p style={{ marginBottom: '14px' }}>
                                 Soy microbióloga industrial y ambiental egresada de la <strong>Universidad de
-                                Antioquia</strong>, y desde <strong>2015</strong> me dedico exclusivamente a pintar
-                                barriguitas de embarazadas en Colombia. Empecé siendo estudiante, y lo que comenzó
+                                Antioquia</strong>. Empecé en <strong>2014</strong> haciendo maquillaje corporal, en <strong>2015</strong> pinté
+                                mis primeras barriguitas de embarazadas y en <strong>2016</strong> fundé Croko. Empecé siendo estudiante, y lo que comenzó
                                 como un hobby se convirtió en mi propósito: he pintado más de{' '}
                                 <strong>800 barriguitas de forma presencial</strong> en Medellín y el Valle de Aburrá,
                                 y he acompañado a más de <strong>1.000 familias</strong> en todo el país a través del

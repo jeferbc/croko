@@ -768,7 +768,7 @@ module.exports = {
 
         <p>Hola. Si llegaste aquí es probable que alguien cercano a ti esté esperando un bebé —quizás eres tú, quizás es tu pareja, tu hija, tu hermana, o una amiga a la que quieres regalarle algo que de verdad valga la pena—. Tómate un minuto para leerme con calma, porque lo que te voy a contar no se parece a las listas rápidas que encuentras en otros lados.</p>
 
-        <p>Soy <strong>Carolina</strong>, fundadora de Croko. Pinto barriguitas de embarazadas en Colombia <strong>desde 2015</strong>. Empecé como estudiante de microbiología en la Universidad de Antioquia, y hoy tengo más de 800 sesiones presenciales a mis espaldas y más de 1.000 familias acompañadas a través del Kit Croko en todo el país. Esta es la guía que yo quisiera haber encontrado cuando alguien me pregunta <em>"¿cómo es eso de pintarse la barriguita?"</em>.</p>
+        <p>Soy <strong>Carolina</strong>, fundadora de Croko. Pinto barriguitas de embarazadas en Colombia <strong>desde 2015</strong>. Empecé en 2014 haciendo maquillaje corporal (body art) cuando era estudiante de microbiología en la Universidad de Antioquia; en 2015 pinté mis primeras barriguitas y en 2016 fundé Croko. Hoy tengo más de 800 sesiones presenciales a mis espaldas y más de 1.000 familias acompañadas a través del Kit Croko en todo el país. Esta es la guía que yo quisiera haber encontrado cuando alguien me pregunta <em>"¿cómo es eso de pintarse la barriguita?"</em>.</p>
 
         <h2>¿Qué es pintar la barriguita?</h2>
         <p><strong>Pinta barriguitas</strong> —también llamado <strong>belly painting</strong> o <strong><a href="/maquillaje-para-embarazadas">maquillaje prenatal</a></strong>— es convertir el vientre de una mujer embarazada en una obra de arte, usando pinturas cosméticas seguras. Eso dice el diccionario. Yo te lo diría distinto:</p>
@@ -922,7 +922,7 @@ module.exports = {
 
         <hr />
 
-        <p><strong>Sobre la autora:</strong> Carolina es microbióloga industrial y ambiental egresada de la Universidad de Antioquia, y desde 2015 se dedica exclusivamente al pinta barriguitas en Colombia. Es fundadora de Croko y creadora del primer Kit Pinta Barriguitas creado en Colombia, lanzado en diciembre de 2021. Ha pintado más de 800 barriguitas de forma presencial en Medellín y ha acompañado a más de 1.000 familias a través del kit en todo el país. Vive en Medellín, donde ofrece sus sesiones a domicilio.</p>
+        <p><strong>Sobre la autora:</strong> Carolina es microbióloga industrial y ambiental egresada de la Universidad de Antioquia, hace maquillaje corporal desde 2014 y pinta barriguitas en Colombia desde 2015. Fundó Croko en 2016 y creó el primer Kit Pinta Barriguitas creado en Colombia, lanzado en diciembre de 2021. Ha pintado más de 800 barriguitas de forma presencial en Medellín y ha acompañado a más de 1.000 familias a través del kit en todo el país. Vive en Medellín, donde ofrece sus sesiones a domicilio.</p>
 
         <p><strong>Encuéntrame en:</strong></p>
         <ul>
@@ -930,6 +930,89 @@ module.exports = {
           <li>TikTok: <a href="https://www.tiktok.com/@crokolina" target="_blank" rel="noopener noreferrer">@crokolina</a></li>
           <li>Sitio web: <a href="https://www.croko.co">croko.co</a></li>
         </ul>
+      `
+    },
+    {
+      id: 'pintar-barriguita-en-casa-paso-a-paso',
+      title: 'Cómo pintar la barriguita en casa paso a paso, aunque no sepas dibujar',
+      slug: 'pintar-barriguita-en-casa-paso-a-paso',
+      image: '/assets/images/blog/pintar-barriguita-en-casa-paso-a-paso.jpg',
+      description: 'Guía de Carolina, de Croko, para pintar la barriguita de una embarazada en casa sin saber dibujar: qué necesitas, cómo se pasa el diseño a la piel con una plantilla corporal, cómo rellenar con pintura segura y cuánto tiempo toma.',
+      date: '2026-12-15',
+      dateModified: '2026-12-15',
+      author: 'Carolina (Croko)',
+      content: `
+        <p><em>Por Carolina, de Croko. Diciembre de 2026.</em></p>
+
+        <p><strong>Respuesta corta:</strong> para pintar la barriguita en casa sin saber dibujar necesitas tres cosas: una <strong>plantilla de uso corporal</strong> que, con gel de transferencia, deje el contorno del diseño estampado en la piel, <strong>pinturas cosméticas a base de agua</strong> hechas para piel sensible, y pinceles de varios tamaños. Con el diseño ya marcado, la familia solo tiene que rellenar con color, como un libro para colorear. Toma alrededor de dos horas y se hace de la semana 26 a la 36 del embarazo, sin dejarlo para el final.</p>
+
+        <h2>Por qué creé un kit para pintar la barriguita en casa</h2>
+        <p>Desde 2015 pinto barriguitas en Medellín, y durante años la frase que más escuché fue la misma: <em>"me encantaría, pero nadie en mi familia sabe dibujar"</em>. Muchas familias de otras ciudades querían vivir la experiencia y no podían, o lo intentaban solas y terminaban frustradas porque el dibujo no les quedaba como lo imaginaban.</p>
+
+        <p>Por eso en <strong>diciembre de 2021 lancé el Kit Pinta Barriguitas en Casa</strong>, el primero creado en Colombia. La idea es sencilla: el kit elimina la parte difícil, que es dibujar, y le deja a la familia la parte bonita, que es pintar juntos.</p>
+
+        <h2>Qué necesitas</h2>
+        <ul>
+          <li><strong>Una plantilla de uso corporal con el diseño y gel de transferencia.</strong> El gel humedece la piel, la plantilla se transfiere y deja el contorno marcado, como si el dibujo quedara estampado en la barriguita.</li>
+          <li><strong>Pinturas cosméticas a base de agua.</strong> No uses acrílico ni pintura escolar: no están hechas para estar horas sobre la piel. El kit trae 15 colores hipoalergénicos que se retiran solo con agua.</li>
+          <li><strong>Pinceles de varios tamaños.</strong> Uno grande para rellenar áreas amplias y otros finos para los detalles. El kit trae 4 tipos.</li>
+          <li><strong>Un videotutorial</strong> que te muestra cada paso antes de empezar.</li>
+          <li>Un lugar cómodo para la mamá, buena luz y ropa que no te importe manchar.</li>
+        </ul>
+
+        <h2>Paso a paso</h2>
+        <h3>1. Elige el diseño</h3>
+        <p>El kit trae 4 diseños. Escojan juntos el que más les guste para este momento. Muchas familias guardan los otros para repetir la experiencia con otro grupo de personas: los abuelos, las amigas, los hermanitos.</p>
+
+        <h3>2. Transfiere la plantilla a la barriguita</h3>
+        <p>Humedece con el <strong>gel de transferencia</strong> la zona de la barriguita donde va el diseño, pon la plantilla corporal encima y presiona para que se transfiera. Al retirarla, el contorno del diseño queda estampado en la piel. El videotutorial te muestra este paso en detalle. Es el paso que reemplaza el dibujo: ya nadie tiene que preocuparse por si le queda torcido.</p>
+
+        <h3>3. Rellena con color</h3>
+        <p>Ahora viene lo divertido. Cada persona toma un pincel y rellena una parte del diseño, guiándose por la imagen de referencia a color. Empiecen por las áreas grandes con el pincel grueso y dejen los detalles para los pinceles finos. Si alguien se sale de la línea, no pasa nada: con un pañito húmedo se quita la pintura y se vuelve a pintar.</p>
+
+        <h3>4. Si se animan, pinten el fondo</h3>
+        <p>Algo que veo mucho: la mayoría de familias pinta el personaje principal y ahí se detiene. Y les queda hermoso así. Pero si quieren un acabado más completo, agreguen un fondo sencillo alrededor del personaje: un cielo azul, unas nubes, un pasto verde. No tiene que ser perfecto; un fondo, aunque sea simple, hace que el diseño se vea terminado.</p>
+
+        <h3>5. Tomen las fotos</h3>
+        <p>Cuando la pintura seque, tomen fotos con luz natural, de frente y de perfil. Incluyan las manos de todos los que pintaron sobre la barriguita: es la foto que más se recuerda.</p>
+
+        <h3>6. Retira la pintura con agua</h3>
+        <p>La pintura se quita con agua, fría o tibia. No necesitas jabones especiales.</p>
+
+        <h2>Cuánto tiempo toma</h2>
+        <p>Alrededor de <strong>dos horas</strong>. Depende de cuántas personas participen y de qué tanta práctica tengan con el pincel. Mi consejo: no lo vean como una tarea, sino como un plan. Pongan música, preparen algo de comer y disfruten el rato; el bebé suele moverse mucho mientras lo pintan.</p>
+
+        <h2>El "error" más común</h2>
+        <p>No lo llamaría error: es que la mayoría de las personas cree que no sabe dibujar y eso le genera frustración antes de empezar. Por eso el kit resuelve el dibujo con la plantilla. Con el contorno ya marcado, cualquier persona que sepa colorear puede pintar una barriguita linda, desde los abuelos hasta los hermanitos.</p>
+
+        <h2>Preguntas frecuentes</h2>
+        <p><strong>¿En qué mes del embarazo se pinta la barriguita?</strong><br />
+        De la semana 26 a la 36. Depende de cómo se sienta cada mamá: pintar toma unas 2 horas sentada y, después de la semana 34, a algunas ya se les hace pesado, así que conviene no dejarlo para el final. En ese rango la barriguita ya tiene buen tamaño y el bebé suele responder a los pinceles.</p>
+
+        <p><strong>¿Es seguro para el bebé y para la mamá?</strong><br />
+        Sí, si usas pinturas cosméticas a base de agua, hipoalergénicas y hechas para piel. Las del kit cumplen con eso y se retiran solo con agua. Si la mamá tiene alguna condición especial de piel, consulten antes con su médico.</p>
+
+        <p><strong>¿Necesito saber dibujar?</strong><br />
+        No. La plantilla corporal deja el diseño marcado y solo hay que rellenar con color.</p>
+
+        <p><strong>¿Cuánto cuesta el kit y cuánto se demora en llegar?</strong><br />
+        El Kit Pinta Barriguitas en Casa cuesta $190.000 COP con envío incluido a toda Colombia. Llega en 3 a 10 días hábiles; en Medellín, el mismo día o al siguiente.</p>
+
+        <p><strong>¿Sirve como regalo o para un baby shower?</strong><br />
+        Sí. Es un regalo distinto para una embarazada que ya tiene de todo, y una de las actividades más bonitas para un baby shower, porque todos los invitados pueden participar.</p>
+
+        <p><strong>¿Y si prefiero que me la pinte una artista?</strong><br />
+        Si estás en Medellín o el Valle de Aburrá, puedo ir a pintarte en persona. Mira cómo son las <a href="/belly-painting-medellin">sesiones presenciales en Medellín</a>.</p>
+
+        <hr />
+
+        <p>Si quieres vivir esta experiencia en casa, encuentras el kit en <a href="https://www.croko.co">croko.co</a>. Y si tienes dudas antes de pedirlo, escríbeme por WhatsApp; con gusto te ayudo.</p>
+
+        <p>Con cariño,<br />
+        <strong>Carolina</strong><br />
+        <em>Croko</em></p>
+
+        <p><strong>Sobre la autora:</strong> Carolina Rincón es artista de Medellín y microbióloga de la Universidad de Antioquia. Hace maquillaje corporal desde 2014, pinta barriguitas desde 2015 y fundó Croko en 2016. En diciembre de 2021 creó el primer Kit Pinta Barriguitas de Colombia. Ver más en <a href="/carolina-rincon">su biografía</a>.</p>
       `
     }
   ]

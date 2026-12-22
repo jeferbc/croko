@@ -54,7 +54,7 @@ const HeaderMobile = ({ isKitPage, customTitle }) => {
                                                 <i className="fa fa-clock-o" style={{ fontSize: '1rem', color: '#c0882f' }}></i> Momento ideal: semanas 26-36
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
-                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> +1.000 familias felices
+                                                <i className="fa fa-heart" style={{ color: '#c0882f', fontSize: '1rem' }}></i> Más de 1.000 familias
                                             </span>
                                             <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px' }}>
                                                 <i className="fa fa-truck" style={{ color: '#c0882f', fontSize: '1rem' }}></i> Envío gratis
